@@ -5,11 +5,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout PR branch
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
         with:
           ref: ${{ github.event.pull_request.head.sha }}
       - name: autopep8
-        uses: peter-evans/autopep8@v1
+        uses: peter-evans/autopep8@921e8f57f62a70ba5dd9fac0d1f4834e4d819c22 # v1
         with:
           args: --exit-code --recursive --in-place --aggressive --aggressive .
       - name: Check for modified files
